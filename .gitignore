@@ -1,0 +1,13 @@
+# Secrets & Environment Variables
+.env
+
+# Virtual Environment
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Local SQLite Database
+*.db
